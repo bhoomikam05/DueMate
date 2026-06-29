@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "168257906700",
+    "project_id": "duemate-b2a18",
+    "storage_bucket": "duemate-b2a18.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168257906700:android:ca60532c2a69f25d8ca629",
+        "android_client_info": {
+          "package_name": "com.example.duemate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVee6Kf2pgbRCy_N-1xHheegjfaQcyiwc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
