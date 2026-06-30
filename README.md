@@ -368,10 +368,11 @@ https://duemate-b2a18.web.app
 
 # Android APK
 
-An installable Android APK is included with the submission.
+An installable Android APK is provided below. Download and install it on an Android device to test the application. If prompted during installation, allow installation from unknown sources.
 
 Simply install the APK and start using the application without any additional setup.
-build\app\outputs\flutter-apk\app-release.apk
+
+https://drive.google.com/file/d/1PO17pOwfOBO4ziSOQkG5HSwQrh1-EoOW/view?usp=sharing
 
 ---
 
